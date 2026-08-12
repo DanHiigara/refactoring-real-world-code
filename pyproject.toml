@@ -1,0 +1,19 @@
+[build-system]
+requires=["setuptools>=68","wheel"]
+build-backend="setuptools.build_meta"
+[project]
+name="refactor-case"
+version="0.1.0"
+description="Behavior-preserving refactoring case study with characterization tests and a clearer domain model."
+readme="README.md"
+requires-python=">=3.11"
+license="MIT"
+authors=[{name="Dan Hiigara"}]
+keywords=["refactoring","characterization-tests","domain-modeling","pricing"]
+dependencies=[
+
+]
+[project.optional-dependencies]
+dev=["pytest>=8"]
+[tool.setuptools.packages.find]
+where=["src"]
